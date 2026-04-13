@@ -1,0 +1,15 @@
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\bin\Debug\net6.0\sortowanieBuble.exe
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\bin\Debug\net6.0\sortowanieBuble.deps.json
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\bin\Debug\net6.0\sortowanieBuble.runtimeconfig.json
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\bin\Debug\net6.0\sortowanieBuble.dll
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\bin\Debug\net6.0\sortowanieBuble.pdb
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\obj\Debug\net6.0\sortowanieBuble.csproj.AssemblyReference.cache
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\obj\Debug\net6.0\sortowanieBuble.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\obj\Debug\net6.0\sortowanieBuble.AssemblyInfoInputs.cache
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\obj\Debug\net6.0\sortowanieBuble.AssemblyInfo.cs
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\obj\Debug\net6.0\sortowanieBuble.csproj.CoreCompileInputs.cache
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\obj\Debug\net6.0\sortowanieBuble.dll
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\obj\Debug\net6.0\refint\sortowanieBuble.dll
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\obj\Debug\net6.0\sortowanieBuble.pdb
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\obj\Debug\net6.0\sortowanieBuble.genruntimeconfig.cache
+C:\Users\ZSM 2 PC2\source\repos\sortowanieBuble\obj\Debug\net6.0\ref\sortowanieBuble.dll
