@@ -13,7 +13,7 @@ void bubleSort(int[] t)
       {
        b= false;
         for (int i = 0; i < t.Length - 1; i++)
-            if (t[i + 1] < t[i])
+            if (t[i + 1] > t[i])
             {
                 swap(ref t[i], ref t[i + 1]);
                 b= true;
@@ -29,5 +29,5 @@ void printTab(int[] t)
 {
     for(int i = 0; i < t.Length; i++)
         Console.Write(t[i] + " ");
-    Console.WriteLine();
+    Console.WriteLine();//Nawet dodanie komentarza jest uznawane jako zmana plku, więc nie można tego zrobić bez zmiany daty modyfikacji.";
 }
